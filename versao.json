@@ -1,6 +1,6 @@
 {
- "codigo": 10,
- "nome": "1.10",
- "novidades": "agora é CoeGym, com ícone do Coedino e anilhas na ordem certa",
- "sha256": "5484c871a30a58151f36dc4b1e269845b8d9bd4c6cdb4473458439abd2027caa"
+ "codigo": 16,
+ "nome": "1.16",
+ "novidades": "Arena com chefão da semana, níveis e medalhas, calculadora de anilhas e ícone da barra",
+ "sha256": "415c2eda737012b435115a46002ef5fd85a8b7de9411617e2fc5b9dca4a34076"
 }
