@@ -1,6 +1,6 @@
 {
- "codigo": 8,
- "nome": "1.8",
- "novidades": "desenho animado de cada exercício, perfil com objetivo e pesquisa",
- "sha256": "b7345da6a4407431c601e404450c2d161a61012ecb4200998934914a163cf2cf"
+ "codigo": 10,
+ "nome": "1.10",
+ "novidades": "agora é CoeGym, com ícone do Coedino e anilhas na ordem certa",
+ "sha256": "5484c871a30a58151f36dc4b1e269845b8d9bd4c6cdb4473458439abd2027caa"
 }

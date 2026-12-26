@@ -1,6 +1,6 @@
-# Meu treino
+# CoeGym
 
-Instalador do app Meu treino para Android 8 ou mais novo.
+Instalador do app CoeGym para Android 8 ou mais novo.
 
 1. No celular, baixe [meu-treino.apk](https://github.com/GustavoDiniz17/meu-treino-app/raw/main/meu-treino.apk).
 2. Toque no arquivo e permita a instalação quando o Android pedir.
