@@ -1,6 +1,6 @@
 {
- "codigo": 19,
- "nome": "1.19",
- "novidades": "Mais 24 exercícios em máquina e troca de exercício com parecidos",
- "sha256": "7a3590f1b9bad43a1a3b2f8dbebb8a0f9d9735061db2583eadc5e828fb6fc45c"
+ "codigo": 21,
+ "nome": "1.21",
+ "novidades": "Conta opcional: entre com o Google ou e-mail. Seus treinos continuam só no celular",
+ "sha256": "cc4464d3299e78312812ff3c37bc9e3707904727412d5674f51f19e90a6216ff"
 }
