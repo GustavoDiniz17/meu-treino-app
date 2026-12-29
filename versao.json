@@ -1,6 +1,6 @@
 {
- "codigo": 21,
- "nome": "1.21",
- "novidades": "Conta opcional: entre com o Google ou e-mail. Seus treinos continuam só no celular",
- "sha256": "cc4464d3299e78312812ff3c37bc9e3707904727412d5674f51f19e90a6216ff"
+ "codigo": 23,
+ "nome": "1.23",
+ "novidades": "Compartilhar treino em imagem, aba Conquistas sem chefões e arte nova, com ícone novo",
+ "sha256": "737637f6cab45cbb895adbb39b5e4e0fa33703fddcba66e89ae9451fa28aa5c1"
 }
